@@ -34,9 +34,10 @@ public class AccountTest {
 			 * Account [custId=A2100, acctId=221-22-4577, balance=10000] 결과가 출력되면
 			 * - Account의 toString() 메서드가 호출된 것임		 * 
 			 */
-			//withdraw() 호출
-			account2.withdraw(20000);
 			System.out.println(account2);
+			//withdraw() 호출
+			System.out.println("20000 출금 요청");
+			account2.withdraw(20000);
 		} catch (InsufficientBalanceException e) {
 			System.err.println("Error 메시지 " + e.getMessage() + " " + e.getCurrentBalance());
 		}
