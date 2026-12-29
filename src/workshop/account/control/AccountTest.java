@@ -24,5 +24,10 @@ public class AccountTest {
 		System.out.println("계좌번호 = " + account2.getAcctId());
 		System.out.println("잔액 = " + account2.getBalance());
 		
+		//toString() 메서드 호출하기
+		//workshop.account.entity.Account@2a139a55 결과가 출력되면
+		//부모 클래스 Obejct의 toString() 메서드가 호출된 것임
+		System.out.println(account2);
+		
 	}
 }
