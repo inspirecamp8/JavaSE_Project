@@ -10,7 +10,7 @@ public class Account {
 	
 	//default constructor 
 	public Account() {
-		System.out.println(this.getClass().getName() + "기본생성자 호출됨");
+		System.out.println(this.getClass().getName() + " 기본생성자 호출됨");
 	}
 	
 	//getter, setter method 선언
