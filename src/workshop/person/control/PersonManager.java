@@ -10,8 +10,8 @@ public class PersonManager {
 		persons[0] = new PersonEntity("이성호","7212121028102", "인천 계양구", "032-392-2932");
 		persons[1] = new PersonEntity("김하늘","7302132363217", "서울 강동구", "02-362-1932");
 		
-		for (PersonEntity personEntity : persons) {
-			
+		for (PersonEntity person : persons) {
+			System.out.println(person.getName() + " " + person.getGender());
 		}
 	}
 }
