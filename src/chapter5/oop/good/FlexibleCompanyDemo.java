@@ -9,7 +9,7 @@ public class FlexibleCompanyDemo {
         Employee mereClerk1 = new MereClerk("철수", 100);
         Employee mereClerk2 = new MereClerk("영희", 100);
         
-        Employee manager = new Manager("홍길동", 200);
+        Employee manager = new Manager("홍길동", 200, "인사부");
         System.out.println(manager.getName() + " " + manager.getSalary());
         
         //형변환 한 결과를 임시변수에 저장한 이후에 메서드 호출
@@ -18,9 +18,9 @@ public class FlexibleCompanyDemo {
         
         //형변환 하고 바로 메서드 호출
         ((Manager)manager).getDepartment();
+        System.out.println(((Manager)manager).getDepartment() + " " + manager.getName() + " " + manager.getSalary());
         
-        
-        Manager manager2 = new Manager("둘리",300);
+        Manager manager2 = new Manager("둘리",300,"기획부");
         System.out.println(manager2.getDepartment() + " " + manager2.getName() + " " + manager2.getSalary());
         
         
