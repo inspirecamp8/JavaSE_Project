@@ -19,7 +19,7 @@ public class TestArrayList2 {
 			System.out.println(value);
 		}
 		
-		System.out.println("enhanced for loop");
+		System.out.println("enhanced for loop List");
 		ArrayList<String> newList = new ArrayList<>();
 		newList.add("Hello");
 		//newList.add(10);
@@ -30,7 +30,17 @@ public class TestArrayList2 {
 			System.out.println(value);
 		}
 		
-		Set<String> myset = new HashSet<>();
+		Set<String> mySet = new HashSet<>();
+		mySet.add("Java");
+		mySet.add("Spring");
+		mySet.add("Java");
+		mySet.add("Boot");
+		
+		System.out.println("enhanced for loop Set");
+		for (String value : mySet) {
+			System.out.println(value);
+		}
+		
 		
 		List<String> list = new ArrayList<>();
 		addValues(list);
