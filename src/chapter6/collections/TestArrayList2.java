@@ -6,6 +6,17 @@ import java.util.List;
 public class TestArrayList2 {
 
 	public static void main(String[] args) {
+		ArrayList oldList = new ArrayList();
+		oldList.add("Hello");
+		oldList.add(10); //autoboxing int => Integer
+		oldList.add("Hello");
+		
+		for(int i=0;i < oldList.size();i++) {
+			String value = (String)oldList.get(i);
+			System.out.println(value);
+		}
+		
+		
 		List<String> list = new ArrayList<>();
 		addValues(list);
 		printValues(list);
