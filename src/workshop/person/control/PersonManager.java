@@ -11,6 +11,10 @@ public class PersonManager {
 		manager.fillPersons(persons);
 
 		manager.showPerson(persons);
+		
+		char gender = '여';		
+		System.out.print("성별 " + gender + " 은(는)");
+		System.out.println(" " + manager.findByGender(persons, gender) + " 명 입니다.");
 	}
 	
 	//PersonEntity 배열의 값을 출력하는 메서드
