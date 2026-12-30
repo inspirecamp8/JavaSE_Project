@@ -8,7 +8,13 @@ public class FlexibleCompanyDemo {
     	//Poly + morphism ( 다양한 + 변형(변신) )  
         Employee mereClerk1 = new MereClerk("철수", 100);
         Employee mereClerk2 = new MereClerk("영희", 100);
+        
         Employee manager = new Manager("홍길동", 200);
+        System.out.println(manager.getName() + " " + manager.getSalary());
+        
+        Manager manager2 = new Manager("둘리",300);
+        System.out.println(manager2.getDepartment() + " " + manager2.getName() + " " + manager2.getSalary());
+        
         
         //Heterogeneous Collection
         Employee[] emps = new Employee[3];
@@ -19,10 +25,10 @@ public class FlexibleCompanyDemo {
         for(Employee emp : emps) {
         	System.out.println("현재 월급입니다.");
         	System.out.println(emp.getName() + "의 현재 월급은 " + emp.getSalary() + " 만원 입니다.");
-
         	System.out.println("올린 후의 월급입니다.");        	
         	emp.manageSalary(10);
         	System.out.println(emp.getName() + "의 현재 월급은 " + emp.getSalary() + " 만원 입니다.");        	
+        	System.out.println("");
         }
                 
    }
