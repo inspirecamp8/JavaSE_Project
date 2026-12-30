@@ -31,7 +31,7 @@ public class TestArrayList2 {
 		}
 		
 		Set<String> mySet = new HashSet<>();
-		mySet.add("Java");
+		mySet.add(new String("Java"));
 		mySet.add("Spring");
 		mySet.add("Java");
 		mySet.add("Boot");
