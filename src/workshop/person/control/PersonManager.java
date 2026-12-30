@@ -12,14 +12,16 @@ public class PersonManager {
 
 		manager.showPerson(persons);
 	}
-
+	
+	//PersonEntity 배열의 값을 출력하는 메서드
 	public void showPerson(PersonEntity[] persons) {
 		for (PersonEntity person : persons) {
 			System.out.println(
 					"[이름] " + person.getName() + "\t [성별] " + person.getGender() + "\t [주소] " + person.getAddress());
 		}
 	}
-
+	
+	//PersonEntity 배열에 값을 채워 넣는 메서드
 	public void fillPersons(PersonEntity[] persons) {
 		persons[0] = new PersonEntity("이성호", "7212121028102", "인천 계양구", "032-392-2932");
 		persons[1] = new PersonEntity("김하늘", "7302132363217", "서울 강동구", "02-362-1932");
@@ -35,7 +37,13 @@ public class PersonManager {
 
 	// 입력받은 성별 값과 일치하는 PersonEntity 객체의 건수를 찾는 메서드
 	public int findByGender(PersonEntity[] persons, char gender) {
-		return 0;
+		int personCnt = 0;
+		for (PersonEntity person : persons) {
+			if(person.getGender() == gender) {
+				personCnt++;
+			}
+		}
+		return personCnt;
 	}
 	
 }
