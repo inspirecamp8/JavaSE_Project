@@ -12,6 +12,14 @@ public class FlexibleCompanyDemo {
         Employee manager = new Manager("홍길동", 200);
         System.out.println(manager.getName() + " " + manager.getSalary());
         
+        //형변환 한 결과를 임시변수에 저장한 이후에 메서드 호출
+        Manager m = (Manager)manager;
+        m.getDepartment();
+        
+        //형변환 하고 바로 메서드 호출
+        ((Manager)manager).getDepartment();
+        
+        
         Manager manager2 = new Manager("둘리",300);
         System.out.println(manager2.getDepartment() + " " + manager2.getName() + " " + manager2.getSalary());
         
